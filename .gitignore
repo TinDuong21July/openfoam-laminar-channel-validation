@@ -1,0 +1,37 @@
+# Generated OpenFOAM simulation cases and large time folders
+cases/
+postProcessing/
+processor*/
+dynamicCode/
+VTK/
+log.*
+*.log
+*.foam
+*.OpenFOAM
+
+# Guard against accidental solver runs inside case_template/
+case_template/[1-9]*/
+case_template/constant/polyMesh/
+case_template/postProcessing/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Explicitly keep tracked project directories:
+# case_template/, scripts/, analysis/, results/
+!results/
+!results/validation_summary.csv
+!results/validation_summary.json
+!results/figures/
+!results/figures/*.png
